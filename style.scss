@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    background-color: gold;
+    
+    section{
+        height: 100%;
+        background-color: rgb(0, 0, 0);
+        flex-grow: 1;
+        background-size: cover;
+        background-position: center;
+        transition: all 0.7s cubic-bezier(0.39, 0.575, 0.565, 1);
+    }
+    section:hover{
+        flex-grow: 3;
+    }
+
+    section:nth-child(1){
+        background-image: url(img/itachi.jpg);
+    }
+    section:nth-child(2){
+        background-image: url(img/sasuke.jpg);
+    }
+    section:nth-child(3){
+        background-image: url(img/naruto.jpg);
+    }
+    section:nth-child(4){
+        background-image: url(img/jiraya.jpg);
+    }
+    section:nth-child(5){
+        background-image: url(img/madara.jpg);
+    }
+}
